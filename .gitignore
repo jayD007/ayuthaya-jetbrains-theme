@@ -1,0 +1,13 @@
+# Signing secrets & certificates (never commit!)
+signing/*.pem
+signing/*.key
+signing/*.crt
+signing/*.jar
+
+# Build outputs
+dist/
+build/
+.gradle/
+.idea/
+*.iml
+.DS_Store
